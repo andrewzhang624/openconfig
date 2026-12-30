@@ -1025,7 +1025,7 @@ submodule openconfig-bgp-common {
          When `action` is set to `NO_ACTION`, this value will be ignored.";
     }
     leaf action {
-      type enumeration{
+      type enumeration {
         enum "NO_ACTION" {
           description
             "Take no action using the value of leaf `aigp-increment`.
